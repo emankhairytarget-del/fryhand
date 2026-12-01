@@ -1,0 +1,9 @@
+.git
+.github
+.openai
+.vercel
+node_modules
+.env*
+brand
+docs
+*.zip

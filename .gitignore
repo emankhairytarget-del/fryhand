@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.vercel/
+.openai/
+.env
+.env.*
+!.env.example
+coverage/
+*.log
+.DS_Store
+build-report.json

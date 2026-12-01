@@ -1,0 +1,15 @@
+{
+  "name": "freehand-store",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": "24.x"},
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:production": "node scripts/build.mjs --production",
+    "dev": "node scripts/dev.mjs",
+    "check": "node --check site/app.js && node --check site/motion.js && node --check site/waitlist-client.js && node --check api/waitlist.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "verify": "npm run check && npm test && npm run build && node scripts/verify-build.mjs"
+  }
+}

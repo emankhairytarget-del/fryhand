@@ -5,7 +5,7 @@ import {fileURLToPath} from 'node:url';
 const root=fileURLToPath(new URL('../',import.meta.url)),dist=join(root,'dist');
 const html=await readFile(join(dist,'index.html'),'utf8');
 for(const match of html.matchAll(/(?:src|href)="([^"#]+)"/g)){
- const path=match[1];if(path==='/'||/^https?:|^data:/.test(path))continue;
+ const path=match[1];if(path==='/'||/^https?:|^data:|^mailto:/.test(path))continue;
  assert((await stat(join(dist,path))).isFile(),`Missing ${path}`);
 }
 const files=await readdir(dist);assert(!files.includes('.openai'));assert(!files.some(n=>n.startsWith('.env')));
